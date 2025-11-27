@@ -1,0 +1,12 @@
+s = "ABAB"
+k = 2
+expected = 4
+
+s = "AABABBA"
+k = 1
+expected = 4
+
+s = "AAAA"
+k = 0
+expected = 4
+

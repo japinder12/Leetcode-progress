@@ -1,0 +1,12 @@
+s1 = "ab"
+s2 = "eidbaooo"
+expected = True
+
+s1 = "ab"
+s2 = "eidboaoo"
+expected = False
+
+s1 = "adc"
+s2 = "dcda"
+expected = True
+
